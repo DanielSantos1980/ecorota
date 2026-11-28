@@ -1,0 +1,11 @@
+@startuml
+skinparam componentStyle uml2
+component "API REST\n/deploy" as API
+component "GestorAtividades" as G
+component "RegistoPrototipos" as R
+component "Modelo de atividade\nConfiguracaoAtividade / InstanciaAtividade" as M
+API --> G : criar(activityID, parametros)
+G --> R : clonar(nome)
+R --> M : clonar() / deepcopy
+G --> M : personalizar e instanciar
+@enduml

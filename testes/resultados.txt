@@ -1,0 +1,14 @@
+test_analytics (testes.test_api.TestAPI.test_analytics) ... ok
+test_deploy (testes.test_api.TestAPI.test_deploy) ... ok
+test_erros (testes.test_api.TestAPI.test_erros) ... ok
+test_gets (testes.test_api.TestAPI.test_gets) ... ok
+test_clones_independentes (testes.test_prototype.TestPrototype.test_clones_independentes) ... ok
+test_invalido (testes.test_prototype.TestPrototype.test_invalido) ... ok
+test_personalizacao (testes.test_prototype.TestPrototype.test_personalizacao) ... ok
+test_prototipo_desconhecido (testes.test_prototype.TestPrototype.test_prototipo_desconhecido) ... ok
+test_repeticao (testes.test_prototype.TestPrototype.test_repeticao) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.039s
+
+OK

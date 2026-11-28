@@ -1,0 +1,5 @@
+flowchart LR
+ A[API REST /deploy] -->|criar| G[GestorAtividades]
+ G -->|clonar| R[RegistoPrototipos]
+ R -->|deepcopy| P[ConfiguracaoAtividade]
+ G -->|personalizar e instanciar| M[InstanciaAtividade]
