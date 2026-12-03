@@ -1,20 +1,20 @@
 sequenceDiagram
- actor I as Inven!RA
- participant A as API /deploy
+ participant A as Cliente (API /deploy)
  participant G as GestorAtividades
  participant R as RegistoPrototipos
- participant P as ConfiguracaoAtividade
- I->>A: POST /deploy
- A->>G: criar(activityID, parametros)
- alt Instância existente
+ participant P as ConfiguracaoAtividade (protótipo)
+ A->>G: criar(activity_id, parametros)
+ alt Identificador existente
  G-->>A: instância existente
  else Nova instância
  G->>R: clonar(nome)
  R->>P: clonar()
  P->>P: deepcopy(self)
- P-->>R: cópia independente
+ P-->>R: configuração clonada
  R-->>G: configuração clonada
- G->>G: validar, personalizar e guardar
+ G->>G: validar e personalizar configuração
+ create participant M as InstanciaAtividade
+ G->>M: InstanciaAtividade(activity_id, config)
+ G->>G: guardar em memória
  G-->>A: nova instância
  end
- A-->>I: 200 OK (URL em texto)

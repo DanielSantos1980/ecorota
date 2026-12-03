@@ -1,5 +1,13 @@
 flowchart LR
- A[API REST /deploy] -->|criar| G[GestorAtividades]
- G -->|clonar| R[RegistoPrototipos]
- R -->|deepcopy| P[ConfiguracaoAtividade]
- G -->|personalizar e instanciar| M[InstanciaAtividade]
+ subgraph E[EcoRota]
+ A[API REST]
+ G[GestorAtividades]
+ R[RegistoPrototipos]
+ P[ConfiguracaoAtividade]
+ M[InstanciaAtividade]
+ A -->|criar id, parametros| G
+ G -->|clonar nome| R
+ R -->|clonar| P
+ G -->|construtor| M
+ M -->|contém| P
+ end

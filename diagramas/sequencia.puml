@@ -1,21 +1,21 @@
 @startuml
-actor "Inven!RA" as I
-participant "API /deploy" as A
+participant "Cliente (API /deploy)" as A
 participant "GestorAtividades" as G
 participant "RegistoPrototipos" as R
 participant "ConfiguracaoAtividade\n(protótipo)" as P
-I -> A : POST /deploy(activityID, parâmetros)
-A -> G : criar(activityID, parâmetros)
-alt Instância já existente
+A -> G : criar(activity_id, parametros)
+alt Identificador já existente
  G --> A : instância existente
 else Nova instância
  G -> R : clonar(nome)
  R -> P : clonar()
  P -> P : deepcopy(self)
- P --> R : configuração independente
+ P --> R : configuração clonada
  R --> G : configuração clonada
- G -> G : validar, personalizar e guardar instância
+ G -> G : validar e personalizar configuração
+ create participant "InstanciaAtividade" as M
+ G -> M : InstanciaAtividade(activity_id, config)
+ G -> G : guardar instância em memória
  G --> A : nova instância
 end
-A --> I : 200 OK / URL (text/plain)
 @enduml

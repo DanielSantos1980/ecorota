@@ -1,11 +1,43 @@
 @startuml
+left to right direction
 skinparam componentStyle uml2
-component "API REST\n/deploy" as API
-component "GestorAtividades" as G
-component "RegistoPrototipos" as R
-component "Modelo de atividade\nConfiguracaoAtividade / InstanciaAtividade" as M
-API --> G : criar(activityID, parametros)
-G --> R : clonar(nome)
-R --> M : clonar() / deepcopy
-G --> M : personalizar e instanciar
+component "EcoRota — Activity Provider" {
+  portin "HTTP" as http
+  component "API REST (app.py)" as API
+  component "Padrão Prototype (padroes/prototype.py)" {
+    component "GestorAtividades" as G {
+      portin "criação" as gp
+      portout "clonagem" as gr
+      portout "instanciação" as gi
+    }
+    component "RegistoPrototipos" as R {
+      portin "registo" as rp
+      portout "cópia" as rr
+    }
+  }
+  component "Modelo (modelos/atividade.py)" {
+    component "ConfiguracaoAtividade" as P {
+      portin "clone" as pp
+    }
+    component "InstanciaAtividade" as M {
+      portin "construção" as mp
+    }
+  }
+  interface "criar(id, parametros)" as IC
+  interface "clonar(nome)" as IR
+  interface "clonar()" as IP
+  interface "InstanciaAtividade(id, config)" as IM
+  http -- API
+  API ..> IC : requer
+  gp -- IC : fornece
+  gr ..> IR : requer
+  rp -- IR : fornece
+  rr ..> IP : requer
+  pp -- IP : fornece
+  gi ..> IM : requer
+  mp -- IM : fornece
+  M --> P : contém configuração
+}
+interface "HTTP /deploy" as IH
+IH -- http
 @enduml
