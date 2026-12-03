@@ -1,1 +1,48 @@
-<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EcoRota — Configuração</title><style>body{font-family:Arial,sans-serif;background:#f5f7f5;color:#1e3326;padding:28px}main{max-width:640px;margin:auto;padding:26px;background:white;border-radius:12px}label{display:block;font-weight:600;margin-top:16px}input,textarea{display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit}textarea{min-height:85px}</style></head><body><main><h1>EcoRota — Observação Ambiental</h1><p>Parâmetros da atividade a definir pelo professor na Inven!RA.</p><form id="configuracao-ecorota"><label for="tema">Tema</label><input id="tema" name="tema" value="Sustentabilidade no espaço escolar"><label for="instrucoes">Instruções</label><textarea id="instrucoes" name="instrucoes">Registar observações ambientais e escrever uma reflexão final.</textarea><label for="categorias">Categorias</label><input id="categorias" name="categorias" value="residuos,reciclagem,espacos_verdes"><small>Separar as categorias por vírgulas.</small><label for="minimo_observacoes">Número mínimo de observações</label><input type="number" id="minimo_observacoes" name="minimo_observacoes" min="1" value="3"></form></main></body></html>
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoRota — Configuração</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f7f5;color:#1e3326;padding:28px}
+main{max-width:640px;margin:auto;padding:26px;background:white;border-radius:12px}
+label{display:block;font-weight:600;margin-top:16px}
+input,textarea,select{display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;border:1px solid #87978b;border-radius:4px;background:white;color:#1e3326}
+textarea{min-height:85px}small{display:block;margin-top:5px;color:#42574a}
+</style>
+</head>
+<body><main>
+<h1>EcoRota — Observação Ambiental</h1>
+<p>Parâmetros da atividade a definir pelo professor na Inven!RA.</p>
+<form id="configuracao-ecorota">
+<label for="prototipo">Protótipo da atividade</label>
+<select id="prototipo" name="prototipo">
+<option value="geral">Sustentabilidade geral</option>
+<option value="espacos_verdes">Espaços verdes</option>
+<option value="residuos">Resíduos e reciclagem</option>
+<option value="agua">Recursos hídricos</option>
+</select>
+<small>Ao mudar de protótipo, os campos são preenchidos com a configuração-base. Pode personalizá-los depois.</small>
+<label for="tema">Tema</label><input id="tema" name="tema" required>
+<label for="instrucoes">Instruções</label><textarea id="instrucoes" name="instrucoes" required></textarea>
+<label for="categorias">Categorias</label><input id="categorias" name="categorias" required>
+<small>Separar as categorias por vírgulas.</small>
+<label for="minimo_observacoes">Número mínimo de observações</label><input type="number" id="minimo_observacoes" name="minimo_observacoes" min="1" required>
+</form>
+</main>
+<script type="application/json" id="dados-prototipos">__PROTOTIPOS_JSON__</script>
+<script>
+const prototipos = JSON.parse(document.getElementById('dados-prototipos').textContent);
+const seletor = document.getElementById('prototipo');
+function preencherConfiguracao() {
+    const config = prototipos[seletor.value];
+    document.getElementById('tema').value = config.tema;
+    document.getElementById('instrucoes').value = config.instrucoes;
+    document.getElementById('categorias').value = config.categorias.join(',');
+    document.getElementById('minimo_observacoes').value = config.minimo_observacoes;
+}
+seletor.addEventListener('change', preencherConfiguracao);
+preencherConfiguracao();
+</script>
+</body></html>

@@ -1,5 +1,6 @@
 from modelos.atividade import ConfiguracaoAtividade, InstanciaAtividade
 from threading import RLock
+from dataclasses import asdict
 
 class RegistoPrototipos:
     def __init__(self):
@@ -10,6 +11,9 @@ class RegistoPrototipos:
             'residuos': ConfiguracaoAtividade('Resíduos', instrucoes, ['residuos','reciclagem'], 3),
             'agua': ConfiguracaoAtividade('Recursos hídricos', instrucoes, ['agua','qualidade','consumo'], 3),
         }
+
+    def listar_configuracoes(self):
+        return {nome: asdict(self.clonar(nome)) for nome in self._prototipos}
 
     def clonar(self, nome):
         if nome not in self._prototipos:

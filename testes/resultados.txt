@@ -1,4 +1,5 @@
 test_analytics (testes.test_api.TestAPI.test_analytics) ... ok
+test_configuracao_prototipos (testes.test_api.TestAPI.test_configuracao_prototipos) ... ok
 test_deploy (testes.test_api.TestAPI.test_deploy) ... ok
 test_erros (testes.test_api.TestAPI.test_erros) ... ok
 test_gets (testes.test_api.TestAPI.test_gets) ... ok
@@ -9,6 +10,6 @@ test_prototipo_desconhecido (testes.test_prototype.TestPrototype.test_prototipo_
 test_repeticao (testes.test_prototype.TestPrototype.test_repeticao) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.039s
+Ran 10 tests in 0.052s
 
 OK

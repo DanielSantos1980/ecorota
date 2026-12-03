@@ -1,7 +1,7 @@
 # EcoRota — Observação Ambiental | Padrão Prototype
 
 ## Objetivo
-Integrar um padrão de criação no Activity Provider da Inven!RA, mantendo os cinco serviços da semana 1. Prototype permite reutilizar configurações ambientais através de cópias profundas. O registo contém quatro configurações-base; a seleção opcional `prototipo` é uma extensão local, não um campo exigido pela Inven!RA. Sem seleção utiliza-se o protótipo geral. Os quatro parâmetros do formulário original continuam disponíveis.
+Integrar um padrão de criação no Activity Provider da Inven!RA, mantendo os cinco serviços da semana 1. Prototype permite reutilizar configurações ambientais através de cópias profundas. O registo contém quatro configurações-base; a seleção opcional `prototipo` é agora exposta no formulário e em `/params`, como extensão do projeto cuja integração direta com a Inven!RA ainda está por validar. Sem seleção utiliza-se o protótipo geral. Os quatro parâmetros do formulário original continuam disponíveis.
 
 ## Executar em Windows (PowerShell)
 ```powershell
@@ -25,7 +25,7 @@ Invoke-RestMethod -Uri 'http://127.0.0.1:8000/analytics' -Method Post -ContentTy
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -v
 ```
-9 testes executados com sucesso no ambiente de preparação. Os diagramas de componentes e sequência encontram-se em `diagramas/` (PlantUML e Mermaid).
+10 testes executados com sucesso no ambiente de preparação. Os diagramas de componentes e sequência encontram-se em `diagramas/` (PlantUML e Mermaid).
 
 ## Publicar no Render
 Copiar os ficheiros para a raiz do repositório existente, rever alterações, commit e push. Build: `pip install -r requirements.txt`. Start: `uvicorn app:app --host 0.0.0.0 --port $PORT`. Confirmar deploy e repetir testes HTTP no endereço público.
@@ -39,3 +39,6 @@ Copiar os ficheiros para a raiz do repositório existente, rever alterações, c
 
 ## Referência teórica
 Gamma, E., Helm, R., Johnson, R., & Vlissides, J. (1995). Design Patterns: Elements of Reusable Object-Oriented Software. Addison-Wesley. Prototype.
+
+## Configuração visual (0.2.1)
+O seletor carrega os valores reais do registo de protótipos através do HTML gerado no servidor. Alterar a seleção substitui os campos atuais; depois podem ser personalizados. O formulário continua destinado à recolha pela Inven!RA, sem botão de submissão autónomo. O processo de deploy e os diagramas do padrão mantêm-se.

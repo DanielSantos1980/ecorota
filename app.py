@@ -1,14 +1,16 @@
 """EcoRota — cinco serviços Inven!RA e Prototype no deploy."""
 import os
+import json
 from pathlib import Path
 from urllib.parse import quote
 from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse
 from padroes.prototype import RegistoPrototipos, GestorAtividades
 
-app = FastAPI(title='EcoRota - Integração Inven!RA', version='0.2.0')
+app = FastAPI(title='EcoRota - Integração Inven!RA', version='0.2.1')
 TEMPLATES = Path(__file__).resolve().parent
-gestor = GestorAtividades(RegistoPrototipos())
+registo_prototipos = RegistoPrototipos()
+gestor = GestorAtividades(registo_prototipos)
 
 def base_publica(request):
     dominio = os.environ.get('RENDER_EXTERNAL_HOSTNAME', '').strip()
@@ -36,11 +38,12 @@ def inicio():
 
 @app.get('/config', response_class=HTMLResponse)
 def config():
-    return (TEMPLATES / 'config.html').read_text(encoding='utf-8')
+    dados = json.dumps(registo_prototipos.listar_configuracoes(), ensure_ascii=False).replace('<', '\\u003c')
+    return (TEMPLATES / 'config.html').read_text(encoding='utf-8').replace('__PROTOTIPOS_JSON__', dados)
 
 @app.get('/params')
 def params():
-    return [{'name': n, 'type': 'text/plain'} for n in ('tema','instrucoes','categorias','minimo_observacoes')]
+    return [{'name': n, 'type': 'text/plain'} for n in ('tema','instrucoes','categorias','minimo_observacoes','prototipo')]
 
 @app.api_route('/deploy', methods=['GET','POST'])
 async def deploy(request: Request):
