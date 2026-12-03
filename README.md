@@ -27,8 +27,6 @@ Invoke-RestMethod -Uri 'http://127.0.0.1:8000/analytics' -Method Post -ContentTy
 ```
 10 testes executados com sucesso no ambiente de preparação. Os diagramas de componentes e sequência encontram-se em `diagramas/` (PlantUML e Mermaid).
 
-## Publicar no Render
-Copiar os ficheiros para a raiz do repositório existente, rever alterações, commit e push. Build: `pip install -r requirements.txt`. Start: `uvicorn app:app --host 0.0.0.0 --port $PORT`. Confirmar deploy e repetir testes HTTP no endereço público.
 
 ## Decisões e limitações
 - Configurações e instâncias em memória: reinícios eliminam o estado; múltiplos processos não partilham o registo. Usar um worker para a demonstração. Persistência, autenticação e limitação de pedidos ficam para uma fase posterior; não adequado a produção pública sem essas medidas.
