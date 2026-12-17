@@ -1,43 +1,24 @@
 @startuml
-left to right direction
 skinparam componentStyle uml2
-component "EcoRota — Activity Provider" {
-  portin "HTTP" as http
-  component "API REST (app.py)" as API
-  component "Padrão Prototype (padroes/prototype.py)" {
-    component "GestorAtividades" as G {
-      portin "criação" as gp
-      portout "clonagem" as gr
-      portout "instanciação" as gi
-    }
-    component "RegistoPrototipos" as R {
-      portin "registo" as rp
-      portout "cópia" as rr
-    }
-  }
-  component "Modelo (modelos/atividade.py)" {
-    component "ConfiguracaoAtividade" as P {
-      portin "clone" as pp
-    }
-    component "InstanciaAtividade" as M {
-      portin "construção" as mp
-    }
-  }
-  interface "criar(id, parametros)" as IC
-  interface "clonar(nome)" as IR
-  interface "clonar()" as IP
-  interface "InstanciaAtividade(id, config)" as IM
-  http -- API
-  API ..> IC : requer
-  gp -- IC : fornece
-  gr ..> IR : requer
-  rp -- IR : fornece
-  rr ..> IP : requer
-  pp -- IP : fornece
-  gi ..> IM : requer
-  mp -- IM : fornece
-  M --> P : contém configuração
+component "Inven!RA" as I
+package "EcoRota 0.3.0" {
+  component "API REST\napp.py" as API
+  component "InvenRAAdapter\npadroes/adapter.py" as A
+  component "GestorAtividades\npadroes/prototype.py" as G
+  component "RegistoPrototipos\npadroes/prototype.py" as P
+  component "Modelo de atividade\nmodelos/atividade.py" as M
+  artifact "config.html / index.html" as H
+  component "Registo em memória\n(interno ao gestor)" as R
+  component "Resposta de analíticas\nsimulada (app.py)" as Q
 }
-interface "HTTP /deploy" as IH
-IH -- http
+I --> API : HTTP GET / POST
+API ..> A : criar(activity_id, dados)
+A ..> G : criar(activity_id, parâmetros internos)
+G ..> P : clonar(nome)
+G ..> M : InstanciaAtividade
+P ..> M : ConfiguracaoAtividade.clonar()
+G ..> R : consultar / guardar
+API ..> P : listar_configuracoes()
+API ..> H : renderizar HTML
+API ..> Q : POST /analytics
 @enduml

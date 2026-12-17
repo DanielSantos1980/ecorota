@@ -27,6 +27,7 @@ class GestorAtividades:
         self._lock = RLock()
 
     def criar(self, activity_id, parametros):
+        """Recebe parâmetros internos: categorias em lista e mínimo inteiro."""
         with self._lock:
             if activity_id in self._instancias:
                 return self._instancias[activity_id]
@@ -42,19 +43,13 @@ class GestorAtividades:
                     setattr(config, campo, valor.strip())
             if 'categorias' in parametros:
                 valor = parametros['categorias']
-                if isinstance(valor, str):
-                    valor = valor.split(',')
                 if not isinstance(valor, list) or not all(isinstance(v, str) and v.strip() for v in valor) or not valor:
                     raise ValueError('Categorias inválidas.')
                 config.categorias = [v.strip() for v in valor]
             if 'minimo_observacoes' in parametros:
                 valor = parametros['minimo_observacoes']
-                if isinstance(valor, bool) or not isinstance(valor, (int,str)):
+                if isinstance(valor, bool) or not isinstance(valor, int):
                     raise ValueError('Número mínimo inválido.')
-                try:
-                    valor = int(valor)
-                except ValueError:
-                    raise ValueError('Número mínimo inválido.') from None
                 if valor < 1:
                     raise ValueError('Número mínimo deve ser positivo.')
                 config.minimo_observacoes = valor

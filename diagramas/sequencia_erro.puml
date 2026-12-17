@@ -1,0 +1,13 @@
+@startuml
+actor "Inven!RA" as I
+participant "API FastAPI" as API
+participant "InvenRAAdapter" as A
+participant "GestorAtividades" as G
+I -> API : POST /deploy (activityID válido, mínimo="abc")
+API -> API : ler_pedido()
+API -> A : criar(activity_id, dados)
+A -> A : adaptar_parametros(dados)
+A --> API : ValueError (Número mínimo inválido)
+API --> I : 400 JSON {erro: ...}
+note over G : Não é invocado; não é criada instância.
+@enduml

@@ -15,7 +15,7 @@ class TestPrototype(unittest.TestCase):
         self.assertIsNot(a.configuracao, b.configuracao)
 
     def test_personalizacao(self):
-        a = self.gestor.criar('a', {'tema':'Rio','categorias':'agua,fauna','minimo_observacoes':'5'})
+        a = self.gestor.criar('a', {'tema':'Rio','categorias':['agua','fauna'],'minimo_observacoes':5})
         self.assertEqual(a.configuracao.categorias, ['agua','fauna'])
         self.assertEqual(a.configuracao.minimo_observacoes, 5)
         self.assertEqual(a.configuracao.tema, 'Rio')

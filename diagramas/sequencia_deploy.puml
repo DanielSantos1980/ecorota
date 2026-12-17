@@ -1,0 +1,25 @@
+@startuml
+actor "Inven!RA" as I
+participant "API FastAPI" as API
+participant "InvenRAAdapter" as A
+participant "GestorAtividades" as G
+participant "RegistoPrototipos" as P
+participant "ConfiguracaoAtividade" as C
+I -> API : POST /deploy (ou GET)
+API -> API : ler_pedido() / validar activityID
+API -> A : criar(activity_id, dados)
+A -> A : adaptar_parametros(dados)
+A -> G : criar(activity_id, parâmetros internos)
+alt Instância nova
+ G -> P : clonar(nome)
+ P -> C : clonar() / deepcopy
+ C --> P : configuração independente
+ P --> G : configuração clonada
+ G -> G : validar, personalizar, guardar instância
+else Instância existente
+ G -> G : recuperar instância
+end
+G --> A : InstanciaAtividade
+A --> API : InstanciaAtividade
+API --> I : 200 text/plain — URL /atividade/{id}
+@enduml

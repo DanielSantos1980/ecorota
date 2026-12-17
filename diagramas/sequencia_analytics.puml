@@ -1,0 +1,12 @@
+@startuml
+actor "Inven!RA" as I
+participant "API FastAPI" as API
+I -> API : POST /analytics (activityID)
+API -> API : ler_pedido() / validar activityID
+alt Identificador válido
+ API --> I : 200 JSON (analíticas fictícias)
+else Identificador inválido
+ API --> I : 400 JSON {erro: ...}
+end
+note over API : O Adapter não intervém neste fluxo nesta versão.
+@enduml

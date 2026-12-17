@@ -1,0 +1,21 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=.25, nodesep=.35, ranksep=.55, fontname="DejaVu Sans", labelloc=t, label="EcoRota 0.3.0 | Diagrama de componentes", fontsize=22];
+ node [shape=component, style=filled, fillcolor="#f1f5f9", color="#475569", fontname="DejaVu Sans", fontsize=12, margin=".16,.10"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#475569", arrowsize=.75];
+ I [label="Inven!RA"];
+ subgraph cluster_ecorota {label="Activity Provider EcoRota"; color="#94a3b8"; style=rounded; fontname="DejaVu Sans"; fontsize=14;
+ API [label="API REST\napp.py"];
+ A [label="«Adapter»\nInvenRAAdapter\npadroes/adapter.py", fillcolor="#d1fae5",color="#047857",penwidth=2];
+ Gs [label="GestorAtividades\npadroes/prototype.py"];
+ P [label="«Prototype»\nRegistoPrototipos\npadroes/prototype.py"];
+ M [label="Modelo de atividade\nmodelos/atividade.py"];
+ H [shape=note,label="config.html / index.html"];
+ R [shape=box,label="Registo em memória\n(interno ao gestor)"];
+ Q [label="Analíticas simuladas\n(app.py)"];
+ {rank=same; H; A; Q}
+ API -> H [label="HTML",style=dashed]; API -> A [label="criar(activity_id, dados)",style=dashed]; API -> Q [label="POST /analytics",style=dashed]; API -> P [label="listar_configuracoes()",style=dashed];
+ A -> Gs [label="criar(activity_id,\nparâmetros internos)",style=dashed];
+ Gs -> P [label="clonar(nome)",style=dashed]; Gs -> M [label="InstanciaAtividade",style=dashed]; Gs -> R [label="consultar / guardar",style=dashed]; P -> M [label="clonar configuração",style=dashed];
+ }
+ I -> API [label="HTTP GET / POST"];
+}

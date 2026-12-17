@@ -1,1 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="690" viewBox="0 0 1450 690"><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8" fill="none" stroke="#334155"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="725" y="32" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="700" fill="#172536">EcoRota | Diagrama de componentes — Prototype</text><rect x="55" y="60" width="1370" height="535" fill="#f8fafc" stroke="#334155" stroke-width="1.5" /><text x="75" y="85" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="700" fill="#172536">«component» EcoRota — Activity Provider</text><rect x="320" y="110" width="575" height="435" fill="#edf4fa" stroke="#334155" stroke-width="1.5" /><text x="607" y="135" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#172536">«component» padroes/prototype.py</text><rect x="1040" y="110" width="350" height="435" fill="#edf4fa" stroke="#334155" stroke-width="1.5" /><text x="1215" y="135" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#172536">«component» modelos/atividade.py</text><rect x="85" y="245" width="170" height="100" fill="white" stroke="#334155" stroke-width="1.5" /><text x="170.0" y="270" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="400" fill="#172536">«component»</text><text x="170.0" y="295" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700" fill="#172536">API REST</text><rect x="350" y="245" width="200" height="100" fill="white" stroke="#334155" stroke-width="1.5" /><text x="450.0" y="270" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="400" fill="#172536">«component»</text><text x="450.0" y="295" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700" fill="#172536">GestorAtividades</text><rect x="650" y="170" width="210" height="90" fill="white" stroke="#334155" stroke-width="1.5" /><text x="755.0" y="195" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="400" fill="#172536">«component»</text><text x="755.0" y="220" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700" fill="#172536">RegistoPrototipos</text><rect x="1070" y="170" width="290" height="90" fill="white" stroke="#334155" stroke-width="1.5" /><text x="1215.0" y="195" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="400" fill="#172536">«component»</text><text x="1215.0" y="220" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700" fill="#172536">ConfiguracaoAtividade</text><rect x="1070" y="385" width="290" height="90" fill="white" stroke="#334155" stroke-width="1.5" /><text x="1215.0" y="410" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="400" fill="#172536">«component»</text><text x="1215.0" y="435" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700" fill="#172536">InstanciaAtividade</text><text x="170" y="321" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="400" fill="#172536">app.py /deploy</text><line x1="10" y1="295" x2="85" y2="295" stroke="#334155" stroke-width="1.5"/><rect x="50" y="290" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><rect x="80" y="290" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><circle cx="27" cy="295" r="7" stroke="#334155" fill="white" stroke-width="1.5"/><text x="28" y="275" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="400" fill="#172536">HTTP</text><line x1="255" y1="295" x2="350" y2="295" stroke="#334155" stroke-width="1.5"/><rect x="250" y="290" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><rect x="345" y="290" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><circle cx="306" cy="295" r="7" stroke="#334155" fill="white" stroke-width="1.5"/><path d="M298 283 Q316 295 298 307" stroke="#334155" stroke-width="1.5" fill="none"/><text x="302" y="277" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="400" fill="#172536">criar(...)</text><line x1="550" y1="270" x2="600" y2="270" stroke="#334155" stroke-width="1.5"/><line x1="600" y1="270" x2="600" y2="215" stroke="#334155" stroke-width="1.5"/><line x1="600" y1="215" x2="650" y2="215" stroke="#334155" stroke-width="1.5"/><rect x="545" y="265" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><rect x="645" y="210" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><circle cx="623" cy="215" r="7" stroke="#334155" fill="white" stroke-width="1.5"/><path d="M615 203 Q633 215 615 227" stroke="#334155" stroke-width="1.5" fill="none"/><text x="601" y="195" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="400" fill="#172536">clonar(nome)</text><line x1="860" y1="215" x2="1070" y2="215" stroke="#334155" stroke-width="1.5"/><rect x="855" y="210" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><rect x="1065" y="210" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><circle cx="985" cy="215" r="7" stroke="#334155" fill="white" stroke-width="1.5"/><path d="M977 203 Q995 215 977 227" stroke="#334155" stroke-width="1.5" fill="none"/><text x="965" y="195" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="400" fill="#172536">clonar()</text><line x1="550" y1="320" x2="585" y2="320" stroke="#334155" stroke-width="1.5"/><line x1="585" y1="320" x2="585" y2="430" stroke="#334155" stroke-width="1.5"/><line x1="585" y1="430" x2="1070" y2="430" stroke="#334155" stroke-width="1.5"/><rect x="545" y="315" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><rect x="1065" y="425" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><circle cx="990" cy="430" r="7" stroke="#334155" fill="white" stroke-width="1.5"/><path d="M982 418 Q1000 430 982 442" stroke="#334155" stroke-width="1.5" fill="none"/><text x="820" y="410" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="400" fill="#172536">InstanciaAtividade(id, config)</text><line x1="1215" y1="385" x2="1215" y2="260" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="6 4"/><text x="1230" y="326" font-family="Arial, sans-serif" font-size="13" text-anchor="start" font-weight="400" fill="#172536">contém configuração</text><text x="75" y="575" font-family="Arial, sans-serif" font-size="14" text-anchor="start" font-weight="400" fill="#172536">Interfaces representam contratos de métodos Python; portos representam pontos lógicos de interação.</text><rect x="85" y="625" width="10" height="10" fill="white" stroke="#334155" stroke-width="1.5" /><text x="107" y="635" font-family="Arial, sans-serif" font-size="14" text-anchor="start" font-weight="400" fill="#172536">Porto</text><circle cx="235" cy="630" r="7" stroke="#334155" fill="white" stroke-width="1.5"/><text x="250" y="635" font-family="Arial, sans-serif" font-size="14" text-anchor="start" font-weight="400" fill="#172536">Interface fornecida</text><path d="M429 618 Q447 630 429 642" stroke="#334155" stroke-width="1.5" fill="none"/><text x="450" y="635" font-family="Arial, sans-serif" font-size="14" text-anchor="start" font-weight="400" fill="#172536">Interface requerida</text><line x1="655" y1="630" x2="705" y2="630" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="6 4"/><text x="720" y="635" font-family="Arial, sans-serif" font-size="14" text-anchor="start" font-weight="400" fill="#172536">Dependência</text></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 2.42.4 (0)
+ -->
+<!-- Title: G Pages: 1 -->
+<svg width="597pt" height="631pt"
+ viewBox="0.00 0.00 597.00 631.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 613)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-613 579,-613 579,18 -18,18"/>
+<text text-anchor="middle" x="280.5" y="-573.4" font-family="DejaVu Sans" font-size="22.00">EcoRota 0.3.0 | Diagrama de componentes</text>
+<g id="clust1" class="cluster">
+<title>cluster_ecorota</title>
+<path fill="white" stroke="#94a3b8" d="M20,-8C20,-8 541,-8 541,-8 547,-8 553,-14 553,-20 553,-20 553,-476 553,-476 553,-482 547,-488 541,-488 541,-488 20,-488 20,-488 14,-488 8,-482 8,-476 8,-476 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="280.5" y="-472.8" font-family="DejaVu Sans" font-size="14.00">Activity Provider EcoRota</text>
+</g>
+<!-- I -->
+<g id="node1" class="node">
+<title>I</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="256,-563 178,-563 178,-559 174,-559 174,-555 178,-555 178,-535 174,-535 174,-531 178,-531 178,-527 256,-527 256,-563"/>
+<polyline fill="none" stroke="#475569" points="178,-559 182,-559 182,-555 178,-555 "/>
+<polyline fill="none" stroke="#475569" points="178,-535 182,-535 182,-531 178,-531 "/>
+<text text-anchor="middle" x="217" y="-541.9" font-family="DejaVu Sans" font-size="12.00">Inven!RA</text>
+</g>
+<!-- API -->
+<g id="node2" class="node">
+<title>API</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="256.5,-457 177.5,-457 177.5,-453 173.5,-453 173.5,-449 177.5,-449 177.5,-425 173.5,-425 173.5,-421 177.5,-421 177.5,-417 256.5,-417 256.5,-457"/>
+<polyline fill="none" stroke="#475569" points="177.5,-453 181.5,-453 181.5,-449 177.5,-449 "/>
+<polyline fill="none" stroke="#475569" points="177.5,-425 181.5,-425 181.5,-421 177.5,-421 "/>
+<text text-anchor="middle" x="217" y="-440.4" font-family="DejaVu Sans" font-size="12.00">API REST</text>
+<text text-anchor="middle" x="217" y="-427.4" font-family="DejaVu Sans" font-size="12.00">app.py</text>
+</g>
+<!-- I&#45;&gt;API -->
+<g id="edge10" class="edge">
+<title>I&#45;&gt;API</title>
+<path fill="none" stroke="#475569" d="M217,-526.97C217,-510.2 217,-484.34 217,-464.81"/>
+<polygon fill="#475569" stroke="#475569" points="219.63,-464.64 217,-457.14 214.38,-464.64 219.63,-464.64"/>
+<text text-anchor="middle" x="258.5" y="-499" font-family="DejaVu Sans" font-size="10.00">HTTP GET / POST</text>
+</g>
+<!-- A -->
+<g id="node3" class="node">
+<title>A</title>
+<polygon fill="#d1fae5" stroke="#047857" stroke-width="2" points="156,-366 16,-366 16,-362 12,-362 12,-358 16,-358 16,-321 12,-321 12,-317 16,-317 16,-313 156,-313 156,-366"/>
+<polyline fill="none" stroke="#047857" stroke-width="2" points="16,-362 20,-362 20,-358 16,-358 "/>
+<polyline fill="none" stroke="#047857" stroke-width="2" points="16,-321 20,-321 20,-317 16,-317 "/>
+<text text-anchor="middle" x="86" y="-349.4" font-family="DejaVu Sans" font-size="12.00">«Adapter»</text>
+<text text-anchor="middle" x="86" y="-336.4" font-family="DejaVu Sans" font-size="12.00">InvenRAAdapter</text>
+<text text-anchor="middle" x="86" y="-323.4" font-family="DejaVu Sans" font-size="12.00">padroes/adapter.py</text>
+</g>
+<!-- API&#45;&gt;A -->
+<g id="edge2" class="edge">
+<title>API&#45;&gt;A</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M177.13,-431.73C135.23,-426.31 73.42,-415.41 59,-397 53.34,-389.78 54.35,-381.18 58.24,-372.9"/>
+<polygon fill="#475569" stroke="#475569" points="60.7,-373.87 62.1,-366.05 56.13,-371.29 60.7,-373.87"/>
+<text text-anchor="middle" x="117" y="-389" font-family="DejaVu Sans" font-size="10.00">criar(activity_id, dados)</text>
+</g>
+<!-- P -->
+<g id="node5" class="node">
+<title>P</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="484,-160 332,-160 332,-156 328,-156 328,-152 332,-152 332,-115 328,-115 328,-111 332,-111 332,-107 484,-107 484,-160"/>
+<polyline fill="none" stroke="#475569" points="332,-156 336,-156 336,-152 332,-152 "/>
+<polyline fill="none" stroke="#475569" points="332,-115 336,-115 336,-111 332,-111 "/>
+<text text-anchor="middle" x="408" y="-143.4" font-family="DejaVu Sans" font-size="12.00">«Prototype»</text>
+<text text-anchor="middle" x="408" y="-130.4" font-family="DejaVu Sans" font-size="12.00">RegistoPrototipos</text>
+<text text-anchor="middle" x="408" y="-117.4" font-family="DejaVu Sans" font-size="12.00">padroes/prototype.py</text>
+</g>
+<!-- API&#45;&gt;P -->
+<g id="edge4" class="edge">
+<title>API&#45;&gt;P</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M207.02,-416.74C195.51,-391.72 180.1,-347.18 196,-313 227.57,-245.16 299.02,-193.87 350.24,-164.06"/>
+<polygon fill="#475569" stroke="#475569" points="351.82,-166.18 357.02,-160.17 349.21,-161.63 351.82,-166.18"/>
+<text text-anchor="middle" x="274" y="-279.5" font-family="DejaVu Sans" font-size="10.00">listar_configuracoes()</text>
+</g>
+<!-- H -->
+<g id="node7" class="node">
+<title>H</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="368,-357.5 208,-357.5 208,-321.5 374,-321.5 374,-351.5 368,-357.5"/>
+<polyline fill="none" stroke="#475569" points="368,-357.5 368,-351.5 "/>
+<polyline fill="none" stroke="#475569" points="374,-351.5 368,-351.5 "/>
+<text text-anchor="middle" x="291" y="-336.4" font-family="DejaVu Sans" font-size="12.00">config.html / index.html</text>
+</g>
+<!-- API&#45;&gt;H -->
+<g id="edge1" class="edge">
+<title>API&#45;&gt;H</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M231.98,-416.67C243.83,-401.37 260.43,-379.95 273.01,-363.72"/>
+<polygon fill="#475569" stroke="#475569" points="275.26,-365.09 277.78,-357.56 271.11,-361.88 275.26,-365.09"/>
+<text text-anchor="middle" x="268" y="-389" font-family="DejaVu Sans" font-size="10.00">HTML</text>
+</g>
+<!-- Q -->
+<g id="node9" class="node">
+<title>Q</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="544.5,-359.5 399.5,-359.5 399.5,-355.5 395.5,-355.5 395.5,-351.5 399.5,-351.5 399.5,-327.5 395.5,-327.5 395.5,-323.5 399.5,-323.5 399.5,-319.5 544.5,-319.5 544.5,-359.5"/>
+<polyline fill="none" stroke="#475569" points="399.5,-355.5 403.5,-355.5 403.5,-351.5 399.5,-351.5 "/>
+<polyline fill="none" stroke="#475569" points="399.5,-327.5 403.5,-327.5 403.5,-323.5 399.5,-323.5 "/>
+<text text-anchor="middle" x="472" y="-342.9" font-family="DejaVu Sans" font-size="12.00">Analíticas simuladas</text>
+<text text-anchor="middle" x="472" y="-329.9" font-family="DejaVu Sans" font-size="12.00">(app.py)</text>
+</g>
+<!-- API&#45;&gt;Q -->
+<g id="edge3" class="edge">
+<title>API&#45;&gt;Q</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M256.56,-421.18C298.61,-405.44 365.54,-380.37 413.64,-362.36"/>
+<polygon fill="#475569" stroke="#475569" points="414.79,-364.73 420.89,-359.64 412.95,-359.81 414.79,-364.73"/>
+<text text-anchor="middle" x="382" y="-389" font-family="DejaVu Sans" font-size="10.00">POST /analytics</text>
+</g>
+<!-- Gs -->
+<g id="node4" class="node">
+<title>Gs</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="168,-251 16,-251 16,-247 12,-247 12,-243 16,-243 16,-219 12,-219 12,-215 16,-215 16,-211 168,-211 168,-251"/>
+<polyline fill="none" stroke="#475569" points="16,-247 20,-247 20,-243 16,-243 "/>
+<polyline fill="none" stroke="#475569" points="16,-219 20,-219 20,-215 16,-215 "/>
+<text text-anchor="middle" x="92" y="-234.4" font-family="DejaVu Sans" font-size="12.00">GestorAtividades</text>
+<text text-anchor="middle" x="92" y="-221.4" font-family="DejaVu Sans" font-size="12.00">padroes/prototype.py</text>
+</g>
+<!-- A&#45;&gt;Gs -->
+<g id="edge5" class="edge">
+<title>A&#45;&gt;Gs</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M87.44,-312.99C88.35,-296.7 89.54,-275.61 90.48,-259.03"/>
+<polygon fill="#475569" stroke="#475569" points="93.11,-258.94 90.91,-251.3 87.87,-258.64 93.11,-258.94"/>
+<text text-anchor="middle" x="140.5" y="-285" font-family="DejaVu Sans" font-size="10.00">criar(activity_id,</text>
+<text text-anchor="middle" x="140.5" y="-274" font-family="DejaVu Sans" font-size="10.00">parâmetros internos)</text>
+</g>
+<!-- Gs&#45;&gt;P -->
+<g id="edge6" class="edge">
+<title>Gs&#45;&gt;P</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M127.63,-210.93C151.17,-198.61 179.99,-184.14 193,-180 247.45,-162.68 264.23,-172.42 320,-160 321.46,-159.68 322.92,-159.34 324.4,-159"/>
+<polygon fill="#475569" stroke="#475569" points="325.16,-161.51 331.83,-157.21 323.93,-156.41 325.16,-161.51"/>
+<text text-anchor="middle" x="226" y="-183" font-family="DejaVu Sans" font-size="10.00">clonar(nome)</text>
+</g>
+<!-- M -->
+<g id="node6" class="node">
+<title>M</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="326,-56 174,-56 174,-52 170,-52 170,-48 174,-48 174,-24 170,-24 170,-20 174,-20 174,-16 326,-16 326,-56"/>
+<polyline fill="none" stroke="#475569" points="174,-52 178,-52 178,-48 174,-48 "/>
+<polyline fill="none" stroke="#475569" points="174,-24 178,-24 178,-20 174,-20 "/>
+<text text-anchor="middle" x="250" y="-39.4" font-family="DejaVu Sans" font-size="12.00">Modelo de atividade</text>
+<text text-anchor="middle" x="250" y="-26.4" font-family="DejaVu Sans" font-size="12.00">modelos/atividade.py</text>
+</g>
+<!-- Gs&#45;&gt;M -->
+<g id="edge7" class="edge">
+<title>Gs&#45;&gt;M</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M74.04,-210.93C69.19,-204.92 64.36,-198.02 61,-191 44.81,-157.22 32.42,-137.62 54,-107 79.47,-70.85 125.38,-53.27 166.37,-44.76"/>
+<polygon fill="#475569" stroke="#475569" points="167.11,-47.29 173.96,-43.28 166.1,-42.14 167.11,-47.29"/>
+<text text-anchor="middle" x="99.5" y="-131" font-family="DejaVu Sans" font-size="10.00">InstanciaAtividade</text>
+</g>
+<!-- R -->
+<g id="node8" class="node">
+<title>R</title>
+<polygon fill="#f1f5f9" stroke="#475569" points="307,-153.5 157,-153.5 157,-113.5 307,-113.5 307,-153.5"/>
+<text text-anchor="middle" x="232" y="-136.9" font-family="DejaVu Sans" font-size="12.00">Registo em memória</text>
+<text text-anchor="middle" x="232" y="-123.9" font-family="DejaVu Sans" font-size="12.00">(interno ao gestor)</text>
+</g>
+<!-- Gs&#45;&gt;R -->
+<g id="edge8" class="edge">
+<title>Gs&#45;&gt;R</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M75.07,-210.77C68.51,-200.95 64.07,-189.16 71,-180 71.72,-179.05 114.25,-167.05 155.4,-155.62"/>
+<polygon fill="#475569" stroke="#475569" points="156.27,-158.1 162.79,-153.56 154.87,-153.04 156.27,-158.1"/>
+<text text-anchor="middle" x="117" y="-183" font-family="DejaVu Sans" font-size="10.00">consultar / guardar</text>
+</g>
+<!-- P&#45;&gt;M -->
+<g id="edge9" class="edge">
+<title>P&#45;&gt;M</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M365.66,-106.91C341.7,-92.43 311.96,-74.45 288.63,-60.35"/>
+<polygon fill="#475569" stroke="#475569" points="289.7,-57.93 281.93,-56.3 286.99,-62.42 289.7,-57.93"/>
+<text text-anchor="middle" x="377" y="-79" font-family="DejaVu Sans" font-size="10.00">clonar configuração</text>
+</g>
+</g>
+</svg>

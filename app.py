@@ -1,4 +1,4 @@
-"""EcoRota — cinco serviços Inven!RA e Prototype no deploy."""
+"""EcoRota — cinco serviços Inven!RA; Adapter e Prototype no deploy."""
 import os
 import json
 from pathlib import Path
@@ -6,11 +6,13 @@ from urllib.parse import quote
 from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse
 from padroes.prototype import RegistoPrototipos, GestorAtividades
+from padroes.adapter import InvenRAAdapter
 
-app = FastAPI(title='EcoRota - Integração Inven!RA', version='0.2.1')
+app = FastAPI(title='EcoRota - Integração Inven!RA', version='0.3.0')
 TEMPLATES = Path(__file__).resolve().parent
 registo_prototipos = RegistoPrototipos()
 gestor = GestorAtividades(registo_prototipos)
+adapter = InvenRAAdapter(gestor)
 
 def base_publica(request):
     dominio = os.environ.get('RENDER_EXTERNAL_HOSTNAME', '').strip()
@@ -49,7 +51,7 @@ def params():
 async def deploy(request: Request):
     try:
         activity_id, dados = await ler_pedido(request)
-        gestor.criar(activity_id, dados)
+        adapter.criar(activity_id, dados)
     except ValueError as exc:
         return JSONResponse({'erro': str(exc)}, status_code=400)
     return PlainTextResponse(base_publica(request) + '/atividade/' + quote(activity_id, safe=''))
